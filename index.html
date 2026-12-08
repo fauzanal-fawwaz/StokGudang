@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Prototipe akademik pemantauan stok dan suhu PT Segar Distribusi Nusantara.">
+  <title>Monitoring Stok dan Suhu Gudang</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="data.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body class="antialiased">
+  <a class="skip-link" href="#ringkasan">Langsung ke Ringkasan</a>
+  <header class="topbar">
+    <div class="shell topbar-inner flex flex-wrap items-center justify-between gap-3">
+      <a class="brand inline-flex items-center gap-3" href="#ringkasan">
+        <span class="brand-mark" aria-hidden="true"><span></span></span>
+        <span>PT Segar Distribusi Nusantara</span>
+      </a>
+      <span class="demo-label">Mode Demonstrasi — Data Simulasi</span>
+    </div>
+  </header>
+
+  <div class="shell layout">
+    <aside class="sidebar">
+      <nav class="navigation" aria-label="Menu utama">
+        <a href="#ringkasan" aria-current="location">Ringkasan</a>
+        <a href="#visual-gudang">Visual Gudang</a>
+        <a href="#barang">Daftar Barang</a>
+        <a href="#transaksi">Barang Masuk dan Keluar</a>
+        <a href="#suhu">Pemantauan Suhu</a>
+        <a href="#peringatan">Peringatan</a>
+        <a href="#riwayat">Riwayat Kegiatan</a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <div id="dashboard-view" class="dashboard grid gap-6">
+        <section id="ringkasan" aria-labelledby="judul-ringkasan">
+          <div class="hero">
+            <h1>Monitoring Stok dan Suhu Gudang</h1>
+            <h2 id="judul-ringkasan">Ringkasan</h2>
+            <p>Prototipe akademik untuk studi kasus gudang dingin.</p>
+          </div>
+          <dl class="summary grid gap-3">
+            <div class="metric panel">
+              <dt>Jenis Barang</dt>
+              <dd id="summary-items">—</dd>
+              <dd class="metric-detail">Dalam daftar barang</dd>
+            </div>
+            <div class="metric panel">
+              <dt>Stok Rendah</dt>
+              <dd id="summary-low">—</dd>
+              <dd class="metric-detail">Di bawah batas minimum</dd>
+            </div>
+            <div class="metric panel temperature-metric">
+              <dt>Suhu Terbaru</dt>
+              <dd id="summary-temp">—</dd>
+              <dd class="metric-detail">Sensor Dekat Pintu</dd>
+            </div>
+            <div class="metric panel">
+              <dt>Peringatan Aktif</dt>
+              <dd id="summary-alerts">—</dd>
+              <dd class="metric-detail">Kondisi belum pulih</dd>
+            </div>
+          </dl>
+        </section>
+
+        <div id="dashboard-controls" class="view-slot">
+          <section id="demo-controls" class="panel demo-panel" aria-labelledby="judul-demo">
+            <div class="flex flex-wrap items-start justify-between gap-3">
+              <div>
+                <h2 id="judul-demo">Kontrol Demonstrasi</h2>
+                <p class="helper">Waktu simulasi dipercepat untuk demonstrasi.</p>
+              </div>
+              <span id="simulation-status" class="pill" data-tone="neutral">Simulasi dijeda</span>
+            </div>
+            <div class="demo-actions flex flex-wrap gap-2">
+              <button id="start-demo" class="button primary" type="button">Mulai Simulasi</button>
+              <button id="pause-demo" class="button" type="button">Jeda Simulasi</button>
+              <button id="heat-demo" class="button heat" type="button">Simulasikan Suhu Tinggi</button>
+              <button id="recover-demo" class="button" type="button">Pulihkan Suhu</button>
+              <button id="stock-demo" class="button" type="button">Simulasikan Barang Keluar</button>
+              <button id="reset-demo" class="button reset" type="button">Reset Demo</button>
+            </div>
+            <p id="demo-message" class="feedback" role="status"></p>
+          </section>
+        </div>
+
+        <div class="monitoring-grid grid gap-6">
+          <section id="suhu" class="panel section-panel" aria-labelledby="judul-suhu">
+            <h2 id="judul-suhu">Pemantauan Suhu</h2>
+            <p class="helper">Kisaran normal studi kasus ini 2–8 °C.</p>
+            <div id="sensors" class="sensor-grid grid gap-3"></div>
+            <h3 class="subheading">Bacaan Terakhir</h3>
+            <div class="table-wrap">
+              <table class="reading-table" aria-label="Bacaan Terakhir">
+                <thead><tr><th scope="col">Waktu</th><th scope="col">Dekat Pintu</th><th scope="col">Bagian Belakang</th></tr></thead>
+                <tbody id="readings"></tbody>
+              </table>
+            </div>
+          </section>
+
+          <div id="dashboard-alerts" class="view-slot">
+            <section id="peringatan" class="panel section-panel" aria-labelledby="judul-peringatan">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <h2 id="judul-peringatan">Peringatan</h2>
+                <span id="alert-count" class="pill" data-tone="neutral"></span>
+              </div>
+              <p class="helper">Pantau suhu tinggi dan stok yang perlu ditambah.</p>
+              <div id="alerts" class="alert-list"></div>
+              <p id="alert-message" class="feedback" role="status"></p>
+            </section>
+          </div>
+        </div>
+
+        <div class="inventory-grid grid gap-6">
+          <section id="barang" class="panel section-panel" aria-labelledby="judul-barang">
+            <h2 id="judul-barang">Daftar Barang</h2>
+            <div class="table-wrap inventory-table" tabindex="0" role="region" aria-label="Tabel Daftar Barang">
+              <table>
+                <thead><tr><th scope="col">Jenis Barang</th><th scope="col">Jumlah Tersedia</th><th scope="col">Satuan</th><th scope="col">Batas Stok Minimum</th><th scope="col">Status</th></tr></thead>
+                <tbody id="items"></tbody>
+              </table>
+            </div>
+          </section>
+
+          <section id="transaksi" class="panel section-panel" aria-labelledby="judul-transaksi">
+            <h2 id="judul-transaksi">Barang Masuk dan Keluar</h2>
+            <form id="stock-form" class="stock-form grid gap-3" novalidate>
+              <div class="field">
+                <label for="item-input">Jenis Barang</label>
+                <select id="item-input" name="barang" aria-describedby="stock-hint" required><option value="">Pilih barang</option></select>
+                <p id="stock-hint" class="helper"></p>
+              </div>
+              <div class="form-row grid gap-3">
+                <div class="field">
+                  <label for="type-input">Jenis Transaksi</label>
+                  <select id="type-input" name="jenis" required>
+                    <option value="">Pilih transaksi</option>
+                    <option value="masuk">Barang Masuk</option>
+                    <option value="keluar">Barang Keluar</option>
+                  </select>
+                </div>
+                <div class="field">
+                  <label for="quantity-input">Jumlah (karton)</label>
+                  <input id="quantity-input" name="jumlah" inputmode="numeric" placeholder="Contoh 10" required>
+                </div>
+              </div>
+              <div class="field">
+                <label for="note-input">Catatan <span class="optional">(opsional)</span></label>
+                <textarea id="note-input" name="catatan" rows="2"></textarea>
+              </div>
+              <button class="button primary submit-button" type="submit">Simpan Transaksi</button>
+              <p id="form-message" class="feedback" role="status"></p>
+            </form>
+          </section>
+        </div>
+
+        <section id="riwayat" class="panel section-panel" aria-labelledby="judul-riwayat">
+          <h2 id="judul-riwayat">Riwayat Kegiatan</h2>
+          <p class="helper">Barang masuk dan keluar selama sesi demonstrasi.</p>
+          <div class="table-wrap history-table" tabindex="0" role="region" aria-label="Tabel Riwayat Kegiatan">
+            <table>
+              <thead><tr><th scope="col">Waktu</th><th scope="col">Jenis Transaksi</th><th scope="col">Jenis Barang</th><th scope="col">Jumlah</th><th scope="col">Catatan</th></tr></thead>
+              <tbody id="history"></tbody>
+            </table>
+          </div>
+        </section>
+      </div>
+
+      <section id="visual-gudang" class="dashboard grid gap-6" aria-labelledby="judul-visual" hidden>
+        <header class="hero visual-hero">
+          <h1 id="judul-visual">Visual Gudang</h1>
+          <p>Denah 2D dengan suhu di lokasi sensor dan stok di setiap rak.</p>
+        </header>
+        <div class="visual-grid grid gap-6">
+          <div id="visual-controls" class="view-slot"></div>
+          <section class="panel section-panel visual-floor" aria-labelledby="judul-denah">
+            <h2 id="judul-denah">Denah Gudang Dingin</h2>
+            <p class="helper">Kisaran suhu normal untuk studi kasus ini 2–8 °C.</p>
+
+            <div class="warehouse">
+              <div class="warehouse-end">
+                <div class="warehouse-location warehouse-entry">Pintu Masuk</div>
+                <article id="visual-door" class="floor-sensor"></article>
+              </div>
+
+              <div class="warehouse-aisle">
+                <div id="racks-left" class="rack-row"></div>
+                <div class="aisle-path"><span>Lorong</span></div>
+                <div id="racks-right" class="rack-row"></div>
+              </div>
+
+              <div class="warehouse-end">
+                <article id="visual-back" class="floor-sensor"></article>
+                <div class="warehouse-location">Bagian Belakang</div>
+              </div>
+            </div>
+          </section>
+          <div id="visual-alerts" class="view-slot"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,988 @@
+*, ::before, ::after {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+
+::backdrop {
+  --tw-border-spacing-x: 0;
+  --tw-border-spacing-y: 0;
+  --tw-translate-x: 0;
+  --tw-translate-y: 0;
+  --tw-rotate: 0;
+  --tw-skew-x: 0;
+  --tw-skew-y: 0;
+  --tw-scale-x: 1;
+  --tw-scale-y: 1;
+  --tw-pan-x:  ;
+  --tw-pan-y:  ;
+  --tw-pinch-zoom:  ;
+  --tw-scroll-snap-strictness: proximity;
+  --tw-gradient-from-position:  ;
+  --tw-gradient-via-position:  ;
+  --tw-gradient-to-position:  ;
+  --tw-ordinal:  ;
+  --tw-slashed-zero:  ;
+  --tw-numeric-figure:  ;
+  --tw-numeric-spacing:  ;
+  --tw-numeric-fraction:  ;
+  --tw-ring-inset:  ;
+  --tw-ring-offset-width: 0px;
+  --tw-ring-offset-color: #fff;
+  --tw-ring-color: rgb(59 130 246 / 0.5);
+  --tw-ring-offset-shadow: 0 0 #0000;
+  --tw-ring-shadow: 0 0 #0000;
+  --tw-shadow: 0 0 #0000;
+  --tw-shadow-colored: 0 0 #0000;
+  --tw-blur:  ;
+  --tw-brightness:  ;
+  --tw-contrast:  ;
+  --tw-grayscale:  ;
+  --tw-hue-rotate:  ;
+  --tw-invert:  ;
+  --tw-saturate:  ;
+  --tw-sepia:  ;
+  --tw-drop-shadow:  ;
+  --tw-backdrop-blur:  ;
+  --tw-backdrop-brightness:  ;
+  --tw-backdrop-contrast:  ;
+  --tw-backdrop-grayscale:  ;
+  --tw-backdrop-hue-rotate:  ;
+  --tw-backdrop-invert:  ;
+  --tw-backdrop-opacity:  ;
+  --tw-backdrop-saturate:  ;
+  --tw-backdrop-sepia:  ;
+  --tw-contain-size:  ;
+  --tw-contain-layout:  ;
+  --tw-contain-paint:  ;
+  --tw-contain-style:  ;
+}
+
+/*
+! tailwindcss v3.4.18 | MIT License | https://tailwindcss.com
+*/
+
+/*
+1. Prevent padding and border from affecting element width. (https://github.com/mozdevs/cssremedy/issues/4)
+2. Allow adding a border to an element by just adding a border-width. (https://github.com/tailwindcss/tailwindcss/pull/116)
+*/
+
+*,
+::before,
+::after {
+  box-sizing: border-box;
+  /* 1 */
+  border-width: 0;
+  /* 2 */
+  border-style: solid;
+  /* 2 */
+  border-color: #e5e7eb;
+  /* 2 */
+}
+
+::before,
+::after {
+  --tw-content: '';
+}
+
+/*
+1. Use a consistent sensible line-height in all browsers.
+2. Prevent adjustments of font size after orientation changes in iOS.
+3. Use a more readable tab size.
+4. Use the user's configured `sans` font-family by default.
+5. Use the user's configured `sans` font-feature-settings by default.
+6. Use the user's configured `sans` font-variation-settings by default.
+7. Disable tap highlights on iOS
+*/
+
+html,
+:host {
+  line-height: 1.5;
+  /* 1 */
+  -webkit-text-size-adjust: 100%;
+  /* 2 */
+  -moz-tab-size: 4;
+  /* 3 */
+  -o-tab-size: 4;
+     tab-size: 4;
+  /* 3 */
+  font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  /* 4 */
+  font-feature-settings: normal;
+  /* 5 */
+  font-variation-settings: normal;
+  /* 6 */
+  -webkit-tap-highlight-color: transparent;
+  /* 7 */
+}
+
+/*
+1. Remove the margin in all browsers.
+2. Inherit line-height from `html` so users can set them as a class directly on the `html` element.
+*/
+
+body {
+  margin: 0;
+  /* 1 */
+  line-height: inherit;
+  /* 2 */
+}
+
+/*
+1. Add the correct height in Firefox.
+2. Correct the inheritance of border color in Firefox. (https://bugzilla.mozilla.org/show_bug.cgi?id=190655)
+3. Ensure horizontal rules are visible by default.
+*/
+
+hr {
+  height: 0;
+  /* 1 */
+  color: inherit;
+  /* 2 */
+  border-top-width: 1px;
+  /* 3 */
+}
+
+/*
+Add the correct text decoration in Chrome, Edge, and Safari.
+*/
+
+abbr:where([title]) {
+  -webkit-text-decoration: underline dotted;
+          text-decoration: underline dotted;
+}
+
+/*
+Remove the default font size and weight for headings.
+*/
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: inherit;
+  font-weight: inherit;
+}
+
+/*
+Reset links to optimize for opt-in styling instead of opt-out.
+*/
+
+a {
+  color: inherit;
+  text-decoration: inherit;
+}
+
+/*
+Add the correct font weight in Edge and Safari.
+*/
+
+b,
+strong {
+  font-weight: bolder;
+}
+
+/*
+1. Use the user's configured `mono` font-family by default.
+2. Use the user's configured `mono` font-feature-settings by default.
+3. Use the user's configured `mono` font-variation-settings by default.
+4. Correct the odd `em` font sizing in all browsers.
+*/
+
+code,
+kbd,
+samp,
+pre {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  /* 1 */
+  font-feature-settings: normal;
+  /* 2 */
+  font-variation-settings: normal;
+  /* 3 */
+  font-size: 1em;
+  /* 4 */
+}
+
+/*
+Add the correct font size in all browsers.
+*/
+
+small {
+  font-size: 80%;
+}
+
+/*
+Prevent `sub` and `sup` elements from affecting the line height in all browsers.
+*/
+
+sub,
+sup {
+  font-size: 75%;
+  line-height: 0;
+  position: relative;
+  vertical-align: baseline;
+}
+
+sub {
+  bottom: -0.25em;
+}
+
+sup {
+  top: -0.5em;
+}
+
+/*
+1. Remove text indentation from table contents in Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=999088, https://bugs.webkit.org/show_bug.cgi?id=201297)
+2. Correct table border color inheritance in all Chrome and Safari. (https://bugs.chromium.org/p/chromium/issues/detail?id=935729, https://bugs.webkit.org/show_bug.cgi?id=195016)
+3. Remove gaps between table borders by default.
+*/
+
+table {
+  text-indent: 0;
+  /* 1 */
+  border-color: inherit;
+  /* 2 */
+  border-collapse: collapse;
+  /* 3 */
+}
+
+/*
+1. Change the font styles in all browsers.
+2. Remove the margin in Firefox and Safari.
+3. Remove default padding in all browsers.
+*/
+
+button,
+input,
+optgroup,
+select,
+textarea {
+  font-family: inherit;
+  /* 1 */
+  font-feature-settings: inherit;
+  /* 1 */
+  font-variation-settings: inherit;
+  /* 1 */
+  font-size: 100%;
+  /* 1 */
+  font-weight: inherit;
+  /* 1 */
+  line-height: inherit;
+  /* 1 */
+  letter-spacing: inherit;
+  /* 1 */
+  color: inherit;
+  /* 1 */
+  margin: 0;
+  /* 2 */
+  padding: 0;
+  /* 3 */
+}
+
+/*
+Remove the inheritance of text transform in Edge and Firefox.
+*/
+
+button,
+select {
+  text-transform: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Remove default button styles.
+*/
+
+button,
+input:where([type='button']),
+input:where([type='reset']),
+input:where([type='submit']) {
+  -webkit-appearance: button;
+  /* 1 */
+  background-color: transparent;
+  /* 2 */
+  background-image: none;
+  /* 2 */
+}
+
+/*
+Use the modern Firefox focus style for all focusable elements.
+*/
+
+:-moz-focusring {
+  outline: auto;
+}
+
+/*
+Remove the additional `:invalid` styles in Firefox. (https://github.com/mozilla/gecko-dev/blob/2f9eacd9d3d995c937b4251a5557d95d494c9be1/layout/style/res/forms.css#L728-L737)
+*/
+
+:-moz-ui-invalid {
+  box-shadow: none;
+}
+
+/*
+Add the correct vertical alignment in Chrome and Firefox.
+*/
+
+progress {
+  vertical-align: baseline;
+}
+
+/*
+Correct the cursor style of increment and decrement buttons in Safari.
+*/
+
+::-webkit-inner-spin-button,
+::-webkit-outer-spin-button {
+  height: auto;
+}
+
+/*
+1. Correct the odd appearance in Chrome and Safari.
+2. Correct the outline style in Safari.
+*/
+
+[type='search'] {
+  -webkit-appearance: textfield;
+  /* 1 */
+  outline-offset: -2px;
+  /* 2 */
+}
+
+/*
+Remove the inner padding in Chrome and Safari on macOS.
+*/
+
+::-webkit-search-decoration {
+  -webkit-appearance: none;
+}
+
+/*
+1. Correct the inability to style clickable types in iOS and Safari.
+2. Change font properties to `inherit` in Safari.
+*/
+
+::-webkit-file-upload-button {
+  -webkit-appearance: button;
+  /* 1 */
+  font: inherit;
+  /* 2 */
+}
+
+/*
+Add the correct display in Chrome and Safari.
+*/
+
+summary {
+  display: list-item;
+}
+
+/*
+Removes the default spacing and border for appropriate elements.
+*/
+
+blockquote,
+dl,
+dd,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+hr,
+figure,
+p,
+pre {
+  margin: 0;
+}
+
+fieldset {
+  margin: 0;
+  padding: 0;
+}
+
+legend {
+  padding: 0;
+}
+
+ol,
+ul,
+menu {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/*
+Reset default styling for dialogs.
+*/
+
+dialog {
+  padding: 0;
+}
+
+/*
+Prevent resizing textareas horizontally by default.
+*/
+
+textarea {
+  resize: vertical;
+}
+
+/*
+1. Reset the default placeholder opacity in Firefox. (https://github.com/tailwindlabs/tailwindcss/issues/3300)
+2. Set the default placeholder color to the user's configured gray 400 color.
+*/
+
+input::-moz-placeholder, textarea::-moz-placeholder {
+  opacity: 1;
+  /* 1 */
+  color: #9ca3af;
+  /* 2 */
+}
+
+input::placeholder,
+textarea::placeholder {
+  opacity: 1;
+  /* 1 */
+  color: #9ca3af;
+  /* 2 */
+}
+
+/*
+Set the default cursor for buttons.
+*/
+
+button,
+[role="button"] {
+  cursor: pointer;
+}
+
+/*
+Make sure disabled buttons don't get the pointer cursor.
+*/
+
+:disabled {
+  cursor: default;
+}
+
+/*
+1. Make replaced elements `display: block` by default. (https://github.com/mozdevs/cssremedy/issues/14)
+2. Add `vertical-align: middle` to align replaced elements more sensibly by default. (https://github.com/jensimmons/cssremedy/issues/14#issuecomment-634934210)
+   This can trigger a poorly considered lint error in some tools but is included by design.
+*/
+
+img,
+svg,
+video,
+canvas,
+audio,
+iframe,
+embed,
+object {
+  display: block;
+  /* 1 */
+  vertical-align: middle;
+  /* 2 */
+}
+
+/*
+Constrain images and videos to the parent width and preserve their intrinsic aspect ratio. (https://github.com/mozdevs/cssremedy/issues/14)
+*/
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Make elements with the HTML hidden attribute stay hidden by default */
+
+[hidden]:where(:not([hidden="until-found"])) {
+  display: none;
+}
+
+.flex {
+  display: flex;
+}
+
+.inline-flex {
+  display: inline-flex;
+}
+
+.table {
+  display: table;
+}
+
+.grid {
+  display: grid;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.items-start {
+  align-items: flex-start;
+}
+
+.items-center {
+  align-items: center;
+}
+
+.justify-between {
+  justify-content: space-between;
+}
+
+.gap-2 {
+  gap: 0.5rem;
+}
+
+.gap-3 {
+  gap: 0.75rem;
+}
+
+.gap-6 {
+  gap: 1.5rem;
+}
+
+.antialiased {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.filter {
+  filter: var(--tw-blur) var(--tw-brightness) var(--tw-contrast) var(--tw-grayscale) var(--tw-hue-rotate) var(--tw-invert) var(--tw-saturate) var(--tw-sepia) var(--tw-drop-shadow);
+}
+
+/* Gaya dashboard */
+:root {
+  color-scheme: light;
+  --navy: #102749;
+  --ink: #172f50;
+  --muted: #4d637e;
+  --blue: #1a57a2;
+  --blue-dark: #16467f;
+  --blue-soft: #eaf3ff;
+  --line: #d8e4f1;
+  --surface: #f4f8fd;
+  --white: #fff;
+  --green: #176247;
+  --green-soft: #e9f7ee;
+  --warn: #8b3d15;
+  --warn-soft: #fff0e3;
+}
+
+html { scroll-padding-top: 1rem; }
+
+body {
+  min-width: 0;
+  background: var(--surface);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+h1, h2, h3, strong { font-weight: 700; }
+h2 { font-size: 1.25rem; line-height: 1.3; }
+:focus-visible { outline: 3px solid #2677cc; outline-offset: 3px; }
+
+.skip-link {
+  position: absolute;
+  z-index: 3;
+  inset: .75rem auto auto 1rem;
+  padding: .75rem;
+  background: var(--white);
+  color: var(--navy);
+  transform: translateY(-200%);
+}
+.skip-link:focus { transform: translateY(0); }
+
+.shell { width: min(100% - 3rem, 96rem); margin-inline: auto; }
+.topbar { background: var(--navy); color: white; }
+.topbar-inner { min-height: 4.5rem; padding-block: .8rem; }
+.brand { font-weight: 700; letter-spacing: -.015em; }
+.brand-mark {
+  display: grid;
+  flex: none;
+  width: 2.35rem;
+  height: 2.35rem;
+  place-items: center;
+  border-radius: .65rem;
+  background: #d9ecff;
+}
+.brand-mark span {
+  width: 1.03rem;
+  height: 1.14rem;
+  border: 2px solid #164982;
+  border-radius: .18rem;
+  background: linear-gradient(to bottom, transparent 40%, #164982 40% 55%, transparent 55%);
+}
+.demo-label {
+  padding: .38rem .7rem;
+  border: 1px solid #7399c2;
+  border-radius: .45rem;
+  background: #213d62;
+  color: #f0f7ff;
+  font-size: .875rem;
+  font-weight: 650;
+}
+
+.layout { display: grid; grid-template-columns: 12rem minmax(0, 1fr); gap: 1.5rem; }
+.sidebar { padding-top: 1.55rem; }
+.navigation { position: sticky; top: 1.25rem; display: grid; gap: .25rem; }
+.navigation a {
+  padding: .67rem .78rem;
+  border-radius: .55rem;
+  color: var(--muted);
+  font-size: .925rem;
+  font-weight: 650;
+  line-height: 1.3;
+}
+.navigation a:hover { background: #e9f1fa; color: var(--navy); }
+.navigation a[aria-current] { background: #dcecff; color: #13457f; box-shadow: inset 3px 0 #1e63af; }
+
+.dashboard { min-width: 0; padding-block: 1.5rem 3rem; }
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: .35rem;
+  min-width: 0;
+  padding: 1.55rem clamp(1.15rem, 3vw, 2rem);
+  border-radius: 1rem;
+  background: linear-gradient(112deg, #12315c, #164982 69%, #1d5790);
+  color: white;
+}
+.hero h2 { order: -1; color: #c8e3ff; font-size: .94rem; }
+.hero h1 { max-width: 24ch; font-size: clamp(1.9rem, 3.3vw, 3.15rem); line-height: 1.04; letter-spacing: -.042em; }
+.hero p { margin-top: .28rem; color: #e1efff; }
+.summary { grid-template-columns: repeat(4, minmax(0, 1fr)); margin-top: .78rem; }
+.panel {
+  min-width: 0;
+  border: 1px solid var(--line);
+  border-radius: .9rem;
+  background: var(--white);
+  box-shadow: 0 2px 8px #10274907;
+}
+.metric { padding: .85rem 1rem; }
+.metric dt { color: #334e71; font-size: .875rem; font-weight: 700; }
+.metric dd:not(.metric-detail) {
+  margin-block: .12rem;
+  color: var(--navy);
+  font-size: clamp(1.6rem, 2.6vw, 2.5rem);
+  font-weight: 760;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.18;
+  letter-spacing: -.04em;
+  white-space: nowrap;
+}
+.metric .metric-detail { color: var(--muted); font-size: .875rem; }
+.metric dd[data-attention="true"] { color: var(--warn); }
+.temperature-metric { background: #f0f7ff; border-color: #c9def6; }
+
+.section-panel, .demo-panel { padding: clamp(1rem, 1.9vw, 1.4rem); }
+.helper, .optional { color: var(--muted); font-size: .875rem; }
+.helper { margin-top: .25rem; }
+.demo-actions { margin-top: .9rem; }
+.button {
+  min-height: 2.55rem;
+  padding: .48rem .72rem;
+  border: 1px solid #b3cbe7;
+  border-radius: .52rem;
+  background: #f7fbff;
+  color: #174575;
+  font-size: .875rem;
+  font-weight: 700;
+  text-align: center;
+}
+.button:hover:not(:disabled) { border-color: #487db6; background: #e3effe; }
+.button.primary { border-color: var(--blue); background: var(--blue); color: white; }
+.button.primary:hover:not(:disabled) { background: var(--blue-dark); }
+.button.heat { border-color: #e5b69a; background: #fff4ea; color: var(--warn); }
+.button.heat:hover:not(:disabled) { border-color: #ac6d48; background: #ffe8d5; }
+.button.reset { background: white; }
+.button.compact { min-height: 2.15rem; padding: .26rem .55rem; }
+.button:disabled { border-color: #dce4ef; background: #eff3f8; color: #53677f; cursor: not-allowed; }
+.feedback:empty, #stock-hint:empty { display: none; }
+.feedback {
+  margin-top: .65rem;
+  padding: .48rem .68rem;
+  border-radius: .45rem;
+  background: var(--blue-soft);
+  color: #174575;
+  font-size: .9rem;
+  font-weight: 600;
+}
+.feedback[data-tone="warning"] { background: var(--warn-soft); color: var(--warn); }
+.feedback[data-tone="good"] { background: var(--green-soft); color: var(--green); }
+
+.monitoring-grid { grid-template-columns: minmax(0, 1.17fr) minmax(0, 1fr); align-items: start; }
+.inventory-grid { grid-template-columns: minmax(0, 1.56fr) minmax(0, 1fr); align-items: start; }
+.sensor-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); margin-block: .9rem; }
+.sensor-card { padding: .8rem; border: 1px solid #d6e5f7; border-radius: .65rem; background: #f3f8ff; }
+.sensor-card h3 { font-size: .875rem; line-height: 1.35; }
+.sensor-card[data-hot="true"] { border-color: #edc5aa; background: #fff6ee; }
+.sensor-value { margin-block: .18rem .42rem; font-size: 1.75rem; font-weight: 740; letter-spacing: -.025em; font-variant-numeric: tabular-nums; }
+.sensor-card[data-hot="true"] .sensor-value { color: var(--warn); }
+.sensor-meta { color: var(--muted); font-size: .875rem; }
+.subheading { margin-bottom: .35rem; font-size: .9375rem; }
+.pill {
+  display: inline-block;
+  padding: .19rem .52rem;
+  border-radius: .4rem;
+  background: #ecf1f7;
+  color: #384f6c;
+  font-size: .875rem;
+  font-weight: 675;
+  line-height: 1.4;
+}
+.pill[data-tone="good"] { background: var(--green-soft); color: var(--green); }
+.pill[data-tone="warning"] { background: var(--warn-soft); color: var(--warn); }
+.pill[data-tone="info"] { background: var(--blue-soft); color: #174575; }
+
+.alert-list { display: grid; gap: .65rem; margin-top: .9rem; }
+.alert-card, .empty-state { padding: .82rem; border-radius: .65rem; }
+.alert-card { border: 1px solid #eac8b2; border-left: 4px solid #cb7749; background: #fffbf7; }
+.alert-card[data-recovered="true"] { border-color: #c7ddcf; border-left-color: #53a47d; background: #f7fbf8; }
+.alert-card > p { margin-top: .38rem; }
+.alert-card .alert-subject { color: var(--muted); font-size: .875rem; }
+.alert-actions { margin-top: .65rem; }
+.empty-state { border: 1px dashed #c9d9e9; background: #f7faff; }
+.empty-state p { color: var(--muted); font-size: .875rem; }
+
+.table-wrap { overflow-x: auto; border: 1px solid var(--line); border-radius: .55rem; }
+.inventory-table, .history-table { margin-top: .85rem; }
+table { width: 100%; border-collapse: collapse; text-align: left; }
+th, td { padding: .65rem .72rem; border-bottom: 1px solid #e5edf6; vertical-align: middle; }
+thead th { background: #eef5fd; color: #314f73; font-size: .875rem; font-weight: 700; line-height: 1.25; }
+tbody th { font-weight: 650; }
+tbody tr:last-child > * { border-bottom: 0; }
+tbody tr:nth-child(even) { background: #f9fbfe; }
+tbody tr[data-low="true"] { background: #fff8f0; }
+.reading-table th, .reading-table td { padding: .42rem .55rem; font-size: .875rem; }
+.inventory-table table { min-width: 27rem; }
+.stock-value { font-weight: 730; font-variant-numeric: tabular-nums; }
+.history-table table { min-width: 31rem; }
+.history-table td:last-child { min-width: 8rem; overflow-wrap: anywhere; }
+.empty-cell { padding: 1rem .75rem; color: var(--muted); }
+
+.stock-form { margin-top: .8rem; }
+.field { min-width: 0; }
+.field label { display: block; margin-bottom: .28rem; color: #2b496b; font-size: .9rem; font-weight: 700; }
+.field :is(input, select, textarea) {
+  width: 100%;
+  min-height: 2.55rem;
+  padding: .42rem .6rem;
+  border: 1px solid #adc4de;
+  border-radius: .48rem;
+  background-color: #fbfdff;
+  color: var(--ink);
+}
+.field select {
+  appearance: none;
+  padding-right: 1.7rem;
+  background-image: linear-gradient(45deg, transparent 50%, #3d5f83 50%), linear-gradient(135deg, #3d5f83 50%, transparent 50%);
+  background-position: calc(100% - 14px) 52%, calc(100% - 9px) 52%;
+  background-size: 5px 5px;
+  background-repeat: no-repeat;
+}
+.field textarea { display: block; resize: vertical; }
+.field [aria-invalid="true"] { border-color: #ad542c; }
+.form-row { grid-template-columns: minmax(0, 1.22fr) minmax(0, 1fr); }
+.submit-button { justify-self: start; }
+.stock-form .feedback { margin-top: 0; }
+
+@media (max-width: 72rem) {
+  .layout { grid-template-columns: 10.25rem minmax(0, 1fr); gap: 1rem; }
+  .inventory-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 59rem) {
+  .shell { width: calc(100% - 2rem); }
+  .layout { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .sidebar { padding-top: .65rem; }
+  .navigation { display: flex; flex-wrap: wrap; }
+  .dashboard { padding-top: .75rem; }
+}
+
+@media (max-width: 44rem) {
+  .summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .monitoring-grid { grid-template-columns: minmax(0, 1fr); }
+}
+
+@media (max-width: 26rem) {
+  .shell { width: calc(100% - 1.25rem); }
+  .metric { padding-inline: .7rem; }
+  .sensor-card { padding: .6rem; }
+  .form-row { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Halaman Visual Gudang */
+.main-content { min-width: 0; }
+.dashboard[hidden] { display: none; }
+.view-slot { display: contents; }
+.visual-hero { padding-block: 1rem; }
+.visual-hero h1 { max-width: none; font-size: clamp(1.8rem, 3vw, 2.4rem); }
+.visual-grid {
+  grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  grid-template-areas: "floor controls" "floor alerts";
+  align-items: start;
+}
+.visual-floor { grid-area: floor; }
+#visual-gudang .demo-panel { grid-area: controls; }
+#visual-gudang #peringatan { grid-area: alerts; }
+
+.warehouse {
+  display: grid;
+  gap: .8rem;
+  margin-top: .85rem;
+  padding: clamp(.55rem, 1.4vw, 1rem);
+  border: 2px solid #94b5da;
+  border-radius: .75rem;
+  background-color: #eef6fe;
+  background-image: linear-gradient(#dceafa 1px, transparent 1px), linear-gradient(90deg, #dceafa 1px, transparent 1px);
+  background-size: 1.25rem 1.25rem;
+}
+.warehouse-end { display: grid; justify-items: center; gap: .45rem; }
+.warehouse-location {
+  padding: .19rem .7rem;
+  border-radius: .3rem;
+  background: #d6e7f9;
+  color: #244a76;
+  font-size: .875rem;
+  font-weight: 750;
+  text-align: center;
+}
+.warehouse-entry {
+  border-inline: 4px solid #1e5b98;
+  background: #dcecff;
+}
+.floor-sensor {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  column-gap: .7rem;
+  row-gap: .25rem;
+  padding: .45rem .62rem;
+  border: 1px solid #9fbbdb;
+  border-radius: .5rem;
+  background: #fff;
+  text-align: center;
+}
+.floor-sensor[data-hot="true"] { border-color: #c07a53; background: #fff5eb; }
+.floor-sensor h3 { font-size: .875rem; }
+.floor-sensor p { color: var(--muted); font-size: .79rem; }
+.floor-sensor > strong { color: var(--blue-dark); font-size: 1.25rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.floor-sensor[data-hot="true"] > strong { color: var(--warn); }
+
+.warehouse-aisle {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(2rem, .32fr) minmax(0, 1fr);
+  gap: .45rem;
+}
+.aisle-path {
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  border: 1px dashed #8eadd0;
+  border-radius: .4rem;
+  background: #f5faff;
+  color: #406287;
+  font-size: .84rem;
+  font-weight: 650;
+}
+.aisle-path span { writing-mode: vertical-rl; transform: rotate(180deg); }
+.rack-row { display: grid; grid-template-rows: repeat(3, minmax(min-content, 1fr)); gap: .45rem; align-items: stretch; }
+.stock-rack {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #9bb7d8;
+  border-radius: .45rem;
+  background: #fff;
+}
+.rack-beam {
+  height: .44rem;
+  border-bottom: 1px solid #5d80a9;
+  background: repeating-linear-gradient(90deg, #486e9c 0, #486e9c 6px, #7092ba 6px, #7092ba 10px);
+}
+.rack-content { flex: 1; padding: .4rem .55rem .5rem; }
+.rack-content h3 { font-size: .875rem; line-height: 1.25; }
+.rack-stock { color: var(--navy); font-size: .875rem; line-height: 1.3; }
+.rack-stock strong { font-size: 1.35rem; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; }
+.rack-minimum { margin-bottom: .26rem; color: var(--muted); font-size: .79rem; }
+.stock-rack[data-low="true"] { border-color: #c18462; background: #fff9f2; }
+.stock-rack[data-low="true"] .rack-beam {
+  border-color: #a7623d;
+  background: repeating-linear-gradient(90deg, #a76543 0, #a76543 6px, #c38a68 6px, #c38a68 10px);
+}
+.stock-rack[data-low="true"] .rack-stock { color: var(--warn); }
+
+@media (max-width: 68rem) {
+  .visual-grid {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto;
+    grid-template-areas: "controls" "floor" "alerts";
+  }
+}
+@media (max-width: 26rem) {
+  .warehouse-aisle { grid-template-columns: minmax(0, 1fr) 1.35rem minmax(0, 1fr); gap: .26rem; }
+  .rack-content { padding-inline: .38rem; }
+  .rack-content .pill { padding-inline: .3rem; }
+}
